@@ -6,3 +6,10 @@ These small fixed-size vectors are very useful in many circumstances, e.g.
 - Physical modelling
 - Complex numbers (as 2D vectors)
 - Quaternions (as 4D vectors)
+
+### Examples
+
+```java
+// create a new 3D vector
+Vector3 v=Vector3.of(1,2,3);
+```
