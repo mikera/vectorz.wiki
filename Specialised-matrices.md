@@ -11,7 +11,7 @@ Specialised matrices have both advantages and disadvantages: whether you use the
 - Provide fast, optimised operations
 
 **Cons:**
-- Elements are constrained, so specialised matrices are usually not fully mutable
+- Elements are constrained, so specialised matrices are usually not fully mutable. Use the `isFullyMutable` method to check this property for a given matrix instance.
 - Slower for arbitrary operations not suited to this matrix type
 
 ### Classes available
