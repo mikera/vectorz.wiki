@@ -12,12 +12,21 @@ If you want to download the dependencies manually, you can get them directly fro
 
 ```java
 import mikera.vectorz.*;
-
-....
-
+...
 Vector v=Vector.of(1,2,3,4);
 double sum=v.elementSum(); // => 10.0
 ```
 
 ### Factory classes
 
+There are a lot of helpful static factory methods in the following classes:
+
+ - mikera.vectorz.Vectorz
+ - mikera.matrixx.Matrixx
+ - mikera.arrayz.Arrayz
+
+Example usage:
+
+```java
+Matrix m = Matrix.createSquareMatrix(10); // => 10x10 square matrix, initially filled with zeros
+```
