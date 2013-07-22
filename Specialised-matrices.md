@@ -16,10 +16,15 @@ Specialised matrices have both advantages and disadvantages: whether you use the
 
 ### Classes available
 
+Here are some of the specialised matrix classes available in Vectorz:
+
 - `AMatrix` : base class for all matrix types
  - `Matrix` : general purpose matrix, backed by a fully packed `double[]` array
  - `DiagonalMatrix` : a square diagonal matrix. all values not on the main diagonal are constrained to 0.0
  - `StridedMatrix` : a matrix backed by a `double[]` array but supporting strided indexing and offsets into the array. Very useful for lightweight views / submatrices of a regular `Matrix`.
  - `ZeroMatrix` : an immutable matrix filled with zeros. Requires no storage for elements, and supports very fast operations.
  - `IdentityMatrix` : an immutable identity matrix. Requires no storage for elements. Requires no storage for elements, and supports very fast operations.
+ - `ScalarMatrix` : an efficient matrix which represents scaling by a single scalar value.
  - `PermutationMatrix` : a square matrix that permutes another matrix. Has a single `1.0` in each row and column. Can be used to efficiently permute vectors or other matrices.
+ - `RowMatrix` : an efficient lightweight matrix with a single row.
+ - `ColumnMatrix` : an efficient lightweight matrix with a single column.
