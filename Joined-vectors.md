@@ -8,7 +8,7 @@ Joined vectors are a powerful capability in Vectorz, that allow you to connect v
     // this now contains a length 4 vector with the values 1,2,3,4
 ```
 
-Joined vectors represent *view* over the original data. This means that:
+Joined vectors represent [[views]] over the original data. This means that:
 
  - *No data copying* is performed during the creation of the joined vector. This makes the join operations very efficient if you are using large vectors.
  - If you mutate the joined vector, it will *modify the underlying vectors*.
