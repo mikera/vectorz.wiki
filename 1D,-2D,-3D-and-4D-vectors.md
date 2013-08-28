@@ -2,6 +2,7 @@ Vectorz has special support for 1D, 2D, 3D and 4D vectors. These have the follow
 - The elements are stored in public fields (`x`,`y`,`z` and `t`)
 - They have specialised, efficient functions that operate on and return vectors of the same size / type
 - They require less memory than regular `Vector` values of the same size, improving efficiency
+- They still extend `AVector`, so you get all the standard Vectorz functionality as usual
 
 These small fixed-size vectors are very useful in many circumstances, e.g.
 - 2D and 3D graphics
