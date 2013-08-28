@@ -4,7 +4,7 @@ You need to have the `Vectorz` library .jar and all its dependencies on your cla
 
 The easiest way to do this is to use [Maven](http://maven.apache.org/) (or a similar dependency manager like Leiningen) to download the latest [Vectorz release from the Clojars repository](https://clojars.org/net.mikera/vectorz).
 
-If you want to download the dependencies manually, you can get them directly from the [Clojars repository](https://clojars.org/repo/)
+If you want to download the dependencies manually, you can get them directly from the [Clojars repository](https://clojars.org/repo/net/mikera/vectorz/)
 
 ### Basic Vectorz types
 
