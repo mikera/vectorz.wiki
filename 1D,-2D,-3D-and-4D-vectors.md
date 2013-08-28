@@ -1,4 +1,7 @@
-Vectorz has special support for 1D, 2D, 3D and 4D vectors.
+Vectorz has special support for 1D, 2D, 3D and 4D vectors. These have the following properties:
+- The elements are stored in public fields (`x`,`y`,`z` and `t`)
+- They have specialised, efficient functions that operate on and return vectors of the same size / type
+- They require less memory than regular `Vector` values of the same size, improving efficiency
 
 These small fixed-size vectors are very useful in many circumstances, e.g.
 - 2D and 3D graphics
@@ -12,4 +15,7 @@ These small fixed-size vectors are very useful in many circumstances, e.g.
 ```java
 // create a new 3D vector
 Vector3 v=Vector3.of(1,2,3);
+
+// directly access the x-coordinate of a 3D vector
+double x = v.x;
 ```
