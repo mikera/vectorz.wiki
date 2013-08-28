@@ -8,7 +8,7 @@ If you want to download the dependencies manually, you can get them directly fro
 
 ### Basic Vectorz types
 
-`mikera.vectorz.Vector` is the most basic type in `Vectorz` - it represents a 1D vector of double values.
+`mikera.vectorz.Vector` is the most basic type in `Vectorz` - it represents a one-dimensional vector of double values, analogous to a normal Java array.
 
 ```java
 import mikera.vectorz.*;
