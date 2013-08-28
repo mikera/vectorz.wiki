@@ -18,4 +18,7 @@ Vector3 v=Vector3.of(1,2,3);
 
 // directly access the x-coordinate of a 3D vector
 double x = v.x;
+
+// add to a 3D vector (uses optimised 3D addition)
+v.add(Vector3.of(2,3,4));
 ```
