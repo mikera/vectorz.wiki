@@ -13,7 +13,7 @@ This Wiki contains examples and basic documentation. For more detailed API infor
 
 ### Other information and links
 
-- [[vectorz-clj]] : a vector library for Clojure, developed on top of Vectorz
+- [vectorz-clj](https://github.com/mikera/vectorz-clj) : a vector library for Clojure, developed on top of Vectorz
 
 ### Contributing
 
