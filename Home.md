@@ -7,6 +7,7 @@ This Wiki contains examples and basic documentation. For more detailed API infor
 - [[Getting Started]]
 - [[Joined Vectors]]
 - [[Views]]
+- [[Sparse vectors and matrices]]
 - [[1D, 2D, 3D and 4D Vectors]]
 - [[Specialised Matrices]]
 - [[Linear Algebra]]
