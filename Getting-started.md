@@ -4,7 +4,7 @@ You need to have the *Vectorz* library .jar and all its dependencies on your cla
 
 The easiest way to do this is to use [Maven](http://maven.apache.org/). Simply add the following to the `dependencies` section in your `pom.xml` file:
 
-```xml
+```html
 <dependency>
 	<groupId>net.mikera</groupId>
 	<artifactId>vectorz</artifactId>
