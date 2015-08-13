@@ -1,10 +1,16 @@
 ### Adding Vectorz as a dependency
 
-You need to have the `Vectorz` library .jar and all its dependencies on your classpath if you want to use Vectorz. 
+You need to have the *Vectorz* library .jar and all its dependencies on your classpath if you want to use Vectorz. 
 
-The easiest way to do this is to use [Maven](http://maven.apache.org/) (or a similar dependency manager like Leiningen) to download the latest [Vectorz release from the Clojars repository](https://clojars.org/net.mikera/vectorz).
+The easiest way to do this is to use [Maven](http://maven.apache.org/). Simply add the following to the `dependencies` section in your `pom.xml` file:
 
-If you want to download the dependencies manually, you can get them directly from the [Clojars repository](https://clojars.org/repo/net/mikera/vectorz/)
+```
+<dependency>
+	<groupId>net.mikera</groupId>
+	<artifactId>vectorz</artifactId>
+	<version>0.48.0</version>
+</dependency>
+```
 
 ### Basic Vectorz types
 
